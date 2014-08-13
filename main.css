@@ -1,6 +1,13 @@
+@font-face {
+    font-family: b;
+    src: url(fonts/bodoni-MT-bold.ttf);
+    font-weight: bold;
+    
+}
 .wrapper{
-	width: 1300px;
+	width: 1360px;
 	margin: 0 auto;
+	
 }
 .top-wrap{
 	width: 100%;
@@ -31,6 +38,8 @@
 	top:50%;
 	left:40%;
 	color:white;
+	font-family: b;
+	font-style: italic;
 }
 #watnew h1, #watnew img{
 	float:left;
@@ -81,3 +90,14 @@ h1:first-letter{
   z-index: 2;
 }
 /*-------------------------------------------------*/
+footer{
+	width: 100%;
+}
+.f-index{
+	width:1030px;
+	margin:0 auto;
+	margin-top:50px;
+	color:#868686;a
+	font-family: b;
+	font-size: 2.5em;
+}
