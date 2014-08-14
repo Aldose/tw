@@ -19,11 +19,10 @@
 	margin:0 auto;
 }
 .navbar-nav a{
-	margin:33px 38px 0px 38px;
+	margin:33px 30px 0px 38px;
 	color:white;
 	font-size: 1.5em;
-
-
+	border: 2px solid transparent;
 }
 
 .navbar-nav a:hover{
@@ -99,5 +98,59 @@ footer{
 	margin-top:50px;
 	color:#868686;a
 	font-family: b;
-	font-size: 2.5em;
+	font-size: 2.4em;
+	display:none;
+}
+.f-norm{
+	width: 100%;
+	
+
+}
+.f-formwrap{
+	width: 100%;
+	padding: 20px 0px;
+	background: #BF3C44;
+	overflow: auto;
+	color:white;
+}
+.f-formwrap input{
+	width: 90%;
+	margin-bottom: 20px;
+	background: #BF3C44;
+	border:white solid 3px;
+	line-height: 28px;
+}
+.comm{
+	height: 93px;
+}
+/*---------------------pic.php------*/
+.pic-row{
+	margin-top:10px;
+}
+.img-contain, .att-bx{
+	padding:0px;
+	text-align: center;
+	color: #515151;
+	font-family: b;
+
+}
+.img-contain h2{
+	font-size: 20px;
+}
+.img-contain img{
+	width: 100%;
+	height: 302px;
+}
+
+/*-----------------att--------*/
+
+.att-bx img{
+	width: 100%;
+}
+.info{
+	background: white;
+	transition:background .5s;
+}
+.att-bx:hover + .info:nth-child(even){
+	background:pink;
 }
