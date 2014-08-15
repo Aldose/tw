@@ -62,11 +62,43 @@
 
 
       
-       
 
 
+   /*  $('.att-bx').hover(function() {
+        $( this ).next().css("background-color","#000");
+        $( this ).next().css("background-color","#fff");
+        // Animation complete.
+        });
+     */
 
-    });
+$(".att-bx").hover(
+  function() {
+     $(this).next().children(".att-more").css("background-color","#fff").css("color","#BF3C44");
+  }, function() {
+     $(this).next().children(".att-more").css("background-color","#BF3C44").css("color","#fff");
+  }
+);
+ 
+
+
+/*window.onload = bg;
+ 
+ 
+ 
+ var bg = function(){
+    $("#penis").css("background-color");
+    console.log(bg);
+  };
+
+ if( bg == "rgb(191, 60, 68)"){
+    alert("red");
+  }
+  else{
+    console.log(bg);
+  }*/
+
+
+});
     
     
     </script>

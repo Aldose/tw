@@ -4,6 +4,10 @@
     font-weight: bold;
     
 }
+@font-face {
+    font-family: berlin;
+    src: url(fonts/berlin.ttf);    
+}
 .wrapper{
 	width: 1360px;
 	margin: 0 auto;
@@ -144,13 +148,41 @@ footer{
 
 /*-----------------att--------*/
 
-.att-bx img{
+.att-bx img {
 	width: 100%;
 }
-.info{
-	background: white;
-	transition:background .5s;
+.info-w{
+	margin:0 20px;
 }
-.att-bx:hover + .info:nth-child(even){
-	background:pink;
+.info{
+	position: relative;
+	background-color: white;
+	text-align: right;
+	color:#515151;
+	transition: color .5s, background .5s;
+
+
+	
+	
+}
+.att-bx:hover + .info, .info:hover{
+	background:#BF3C44;
+	color:white;
+}
+.att-more{
+	width: 46px;
+}
+.att-more {
+	display: block;
+	width: 46px;
+	position:absolute;
+	right: 0px;
+	bottom: 0px;
+	padding: 1px 6px;
+	background:#BF3C44;
+	color:white;
+	font-family: berlin;
+	font-size: 12pt
+
+
 }
