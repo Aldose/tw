@@ -61,6 +61,23 @@
         }
 
 
+        
+        $(".att-bx").hover(
+          function() {
+             $(this).next().children(".att-more").css("background-color","#fff").css("color","#BF3C44");
+          }, function() {
+             $(this).next().children(".att-more").css("background-color","#BF3C44").css("color","#fff");
+          }
+        );
+         $(".info").hover(
+          function() {
+             $(this).children(".att-more").css("background-color","#fff").css("color","#BF3C44");
+          }, function() {
+             $(this).children(".att-more").css("background-color","#BF3C44").css("color","#fff");
+          }
+        );
+
+        
       
 
 
@@ -71,14 +88,7 @@
         });
      */
 
-$(".att-bx").hover(
-  function() {
-     $(this).next().children(".att-more").css("background-color","#fff").css("color","#BF3C44");
-  }, function() {
-     $(this).next().children(".att-more").css("background-color","#BF3C44").css("color","#fff");
-  }
-);
- 
+
 
 
 /*window.onload = bg;

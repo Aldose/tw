@@ -16,12 +16,18 @@
   <body>
   <div class="wrapper">
     <div class="top-wrap">
-      <div class="nav-wrap">
-        <ul class="nav navbar-nav">
-            <li><a id="index" href="index.php">Home</a></li>
-            <li><a id="pic" href="pic.php">Pictures</a></li>
-            <li><a id="att" href="att.php">Attractions</a></li>
-            <li><a id="abt" href="abt.php">About</a></li>
-        </ul>
+      <a href="index.php">
+        <div class="logo">
+        </div>
+      </a>
+      <div class="nav-nav-wrap">
+        <div class="nav-wrap">
+          <ul class="nav navbar-nav">
+              <li><a id="index" href="index.php">Home</a></li>
+              <li><a id="pic" href="pic.php">Pictures</a></li>
+              <li><a id="att" href="att.php">Attractions</a></li>
+              <li><a id="abt" href="abt.php">About</a></li>
+          </ul>
+        </div>
       </div>
     </div>
